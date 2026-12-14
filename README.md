@@ -20,3 +20,7 @@ Findings may not represent a real organisation.
 Attendance data alone cannot explain the reasons for absenteeism.
 Project File
 The Power BI report is available in this repository as Project_4_HR_Business_Analysis.pbix.
+Management Presentation
+A 6-slide presentation summarising the HR
+Business Analysis, department attendance,
+key findings, limitations and recommendations.
